@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+<section>
+    <img class="mySlides" src="cat.webp"    style="height:500px;">
+        <img class="mySlides" src="cat1.webp"    style="height:500px;">
+        <img class="mySlides" src="cat2.jpg"    style="height:500px;">
+        <img class="mySlides" src="images (1).jpg"    style="height:500px;">
+        <img class="mySlides" src="images (2).jpg"    style="height:500px;">
+        <img class="mySlides" src="images.jpg"    style="height:500px;">
+        <img class="mySlides" src="istockphoto-1143667752-612x612.jpg"    style="height:500px;">
+        <img class="mySlides" src="istockphoto-1179980317-612x612.jpg"    style="height:500px;">
+        <img class="mySlides" src="RareSnowLeopardCubsMom.webp"    style="height:500px;">
+        <img class="mySlides" src="unique_jaguar-mom-cub.jpg"    style="height:500px;">
+</section>   
+<script>
+var myIndex = 0;
+carousel();
+function carousel(){
+    var i;
+    var x = document.getElementsByClassName("mySlides");
+    for(i=0; i<x.length; i++){
+        x[i].style.display = "none";
+    }
+    myIndex++;
+    if(myIndex > x.length){myIndex = 1}
+    x[myIndex-1].style.display = "block";
+    setTimeout(carousel, 3000);
+}
+</script> 
+</body>
+</html>
